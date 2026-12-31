@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نگین آسوبار | آموزش زبان انگلیسی و ترکی استانبولی</title>
+<meta name="description" content="کلاس‌های خصوصی و آنلاین زبان انگلیسی و ترکی استانبولی با نگین آسوبار — از کودکان تا بزرگسالان، از مبتدی تا پیشرفته، با متد لانگمن و تلفظ امریکن.">
+<link rel="icon" type="image/x-icon" href="img/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+<style>
+:root{--primary:#0f766e;--primary-2:#0d9488;--primary-light:#ccfbf1;--faint:#f0fdfa;--ink:#22303c;--muted:#5f7080;--line:#e7e3d8;--accent:#c9a45c;--bg:#faf7ef;--card:#fff;--r:18px;--sh:0 6px 24px rgba(31,42,51,.06)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Vazirmatn,Tahoma,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;direction:rtl}
+img{max-width:100%}
+a{color:inherit;text-decoration:none}
+.container{max-width:1140px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.logo-mark{width:46px;height:46px;border-radius:12px;object-fit:cover;display:block;flex-shrink:0;box-shadow:0 4px 12px rgba(13,148,136,.25)}
+.logo-text b{display:block;font-size:16.5px;line-height:1.4}
+.logo-text span{display:block;font-size:11.5px;color:var(--muted);line-height:1.4}
+.nav ul{display:flex;align-items:center;gap:2px;list-style:none}
+.nav ul a{display:block;padding:8px 13px;border-radius:10px;font-size:14.5px;font-weight:500;color:#43535f;transition:.2s}
+.nav ul a:hover{background:var(--faint);color:var(--primary)}
+.nav ul a.active{color:var(--primary);font-weight:700}
+.nav-cta{display:flex;align-items:center;gap:10px}
+.menu-btn{display:none;background:none;border:none;font-size:24px;cursor:pointer;color:var(--primary)}
+.mobile-cta{display:none;position:fixed;bottom:0;right:0;left:0;z-index:60;padding:10px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line);box-shadow:0 -10px 30px rgba(0,0,0,.05)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border-radius:13px;font-weight:700;font-size:15px;cursor:pointer;border:none;transition:.2s;font-family:inherit;line-height:1.6}
+.btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#fff;box-shadow:0 8px 20px rgba(13,148,136,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(13,148,136,.34)}
+.btn-outline{border:2px solid var(--primary);color:var(--primary);background:transparent}
+.btn-outline:hover{background:var(--faint)}
+.btn-accent{background:linear-gradient(135deg,#d8b877,#b8944a);color:#33280e;box-shadow:0 8px 20px rgba(184,148,74,.35)}
+.btn-accent:hover{transform:translateY(-2px)}
+.btn-white{background:#fff;color:var(--primary)}
+.btn-ghost{background:transparent;border:2px solid rgba(255,255,255,.7);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero{padding:96px 0 64px;background:radial-gradient(1000px 520px at 88% -10%,rgba(204,251,241,.5),transparent),radial-gradient(760px 460px at 6% 110%,rgba(216,184,119,.2),transparent)}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:8px;background:var(--faint);color:var(--primary);border:1px solid var(--primary-light);padding:5px 15px;border-radius:999px;font-size:13.5px;font-weight:700}
+h1{font-size:42px;line-height:1.55;margin:18px 0 14px;font-weight:800}
+.lead{font-size:16.5px;color:var(--muted);max-width:560px}
+.hero-actions{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap}
+.hero-tags{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.tag{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:13px;color:#3f5161;font-weight:600}
+.hero-visual{position:relative}
+.hero-img{width:100%;height:auto;display:block;border-radius:22px;border:1px solid var(--line);box-shadow:0 24px 50px rgba(15,118,110,.16)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 12px;text-align:center;box-shadow:var(--sh)}
+.stat b{font-size:28px;color:var(--primary);display:block;font-weight:800;line-height:1.6}
+.stat span{font-size:13px;color:var(--muted)}
+section.block{padding:96px 0}
+.sec-head{text-align:center;max-width:660px;margin:0 auto 44px}
+.sec-head h2{font-size:30px;font-weight:800;line-height:1.55}
+.sec-head p{color:var(--muted);margin-top:8px;font-size:15.5px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:var(--sh);transition:.25s}
+.card:hover{transform:translateY(-4px)}
+.card .icon{width:54px;height:54px;border-radius:14px;background:var(--faint);display:grid;place-items:center;font-size:26px;margin-bottom:14px}
+.card-img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line);margin-bottom:14px}
+.card h3{font-size:17.5px;margin-bottom:8px}
+.card p{font-size:14.5px;color:var(--muted)}
+.card ul{list-style:none;margin-top:10px}
+.card ul li{font-size:14px;color:#4a5b68;padding:4px 0;display:flex;gap:8px;align-items:flex-start}
+.card ul li::before{content:'✓';color:var(--primary-2);font-weight:800;flex-shrink:0}
+.card .more{display:inline-block;margin-top:14px;color:var(--primary);font-weight:700;font-size:14px}
+.cta-band{background:linear-gradient(135deg,#0f766e,#0d9488 55%,#14b8a6);border-radius:26px;color:#fff;padding:44px 48px;display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap;box-shadow:0 24px 50px rgba(13,148,136,.28)}
+.cta-band h2{font-size:25px;line-height:1.6}
+.cta-band p{opacity:.92;margin-top:6px;font-size:15px}
+.faq{max-width:760px;margin:0 auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq-q{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;cursor:pointer;font-weight:700;font-size:15.5px}
+.faq-q .chev{transition:.3s;color:var(--primary);flex-shrink:0;font-size:13px}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 22px;color:var(--muted);font-size:14.5px}
+.faq-item.open .faq-a{max-height:300px;padding-bottom:16px}
+.faq-item.open .chev{transform:rotate(180deg)}
+footer{background:#0b2926;color:#b9d9d4;margin-top:64px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:36px;padding:50px 0 30px}
+footer h4{color:#fff;margin-bottom:14px;font-size:15.5px}
+.foot-brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:15.5px;margin-bottom:14px}
+.foot-brand img{width:34px;height:34px;border-radius:9px;flex-shrink:0}
+footer p{font-size:14px}
+footer ul{list-style:none}
+footer ul a{display:block;padding:4px 0;color:#b9d9d4;font-size:14px}
+footer ul a:hover{color:#fff}
+.social{display:flex;gap:10px;margin-top:16px}
+.social a{width:42px;height:42px;border-radius:12px;background:#134440;display:grid;place-items:center;font-size:18px;transition:.2s}
+.social a:hover{background:#1a5b55;transform:translateY(-2px)}
+.foot-bottom{border-top:1px solid #14423d;padding:18px 0;text-align:center;font-size:13px;color:#8fb5b0}
+.reveal{opacity:0;transform:translateY(18px);transition:.6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:920px){
+ section.block{padding:56px 0}
+ .mobile-cta{display:block}body{padding-bottom:74px}
+ .hero-grid{grid-template-columns:1fr;gap:34px}
+ .grid-4{grid-template-columns:1fr 1fr}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .foot-grid{grid-template-columns:1fr 1fr}
+ h1{font-size:31px}
+ .nav ul{display:none;position:absolute;top:72px;right:0;left:0;background:#fff;flex-direction:column;align-items:stretch;padding:12px 20px 18px;border-bottom:1px solid var(--line);box-shadow:0 24px 40px rgba(0,0,0,.1)}
+ .nav ul.open{display:flex}
+ .nav ul a{padding:11px 10px;border-radius:10px}
+ .menu-btn{display:block}
+ .cta-band{padding:34px 26px}
+}
+@media(max-width:560px){
+ .grid-4,.grid-3,.grid-2{grid-template-columns:1fr}
+ .foot-grid{grid-template-columns:1fr}
+ .btn{width:100%}
+ .nav-cta .btn-primary{display:none}
+}
+</style>
+<style>
+.video-card{display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;box-shadow:var(--sh);transition:.25s}
+.video-card:hover{transform:translateY(-4px)}
+.video-card .thumb{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.video-card .thumb img{width:100%;height:auto;display:block}
+.video-card .play{position:absolute;inset:0;display:grid;place-items:center;background:rgba(15,118,110,.28);color:#fff;font-size:30px;transition:.25s}
+.video-card:hover .play{background:rgba(15,118,110,.48)}
+.video-card b{display:block;font-size:15.5px;margin:12px 2px 2px}
+.video-card span{display:block;font-size:13px;color:var(--muted);margin:0 2px 4px}
+.result-strip{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:linear-gradient(135deg,#0f766e,#0d9488 55%,#14b8a6);border-radius:22px;padding:26px 30px;margin-top:28px;color:#fff}
+.r-item b{display:block;font-size:17px}
+.r-item span{font-size:12.5px;opacity:.85}
+.r-link{color:#fff;font-weight:700;font-size:14px;background:rgba(255,255,255,.14);padding:9px 18px;border-radius:11px;transition:.2s;white-space:nowrap}
+.r-link:hover{background:rgba(255,255,255,.26)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="index.html">
+      <img class="logo-mark" src="img/logo-96.png" alt="لوگو نگین آسوبار" width="46" height="46">
+      <div class="logo-text"><b>نگین آسوبار</b><span>مدرس انگلیسی و ترکی استانبولی</span></div>
+    </a>
+    <nav>
+      <ul id="navUl">
+        <li><a href="index.html" class="active">خانه</a></li>
+        <li><a href="courses.html">دوره‌ها</a></li>
+        <li><a href="pricing.html">تعرفه‌ها</a></li>
+        <li><a href="test.html">تست تعیین سطح</a></li>
+        <li><a href="about.html">درباره من</a></li>
+        <li><a href="contact.html">تماس و رزرو</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary">رزرو کلاس</a>
+      <button class="menu-btn" id="menuBtn" aria-label="منو">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- بخش اصلی -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">🎓 مدرس خصوصی زبان انگلیسی و ترکی استانبولی</span>
+          <h1>از الفبا تا مکالمه،<br>با یک مدرسِ همراه</h1>
+          <p class="lead">کلاس‌های خصوصی و نیمه‌خصوصی زبان برای کودکان، نوجوانان و بزرگسالان — آنلاین یا حضوری، از مبتدی تا پیشرفته، با تمرکز ویژه بر تلفظ امریکن و مکالمه واقعی.</p>
+          <div class="hero-actions">
+            <a href="contact.html" class="btn btn-accent">رزرو جلسه مشاوره رایگان</a>
+            <a href="test.html" class="btn btn-outline">تست تعیین سطح رایگان</a>
+          </div>
+          <div class="hero-tags">
+            <span class="tag">🧸 متد لانگمن کودکان</span>
+            <span class="tag">🗣️ تلفظ امریکن</span>
+            <span class="tag">🎬 دوره مجازی در منزل</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <picture>
+            <source srcset="img/hero-banner.webp" type="image/webp">
+            <img src="img/hero-banner.webp" alt="آموزش زبان انگلیسی و ترکی استانبولی با نگین آسوبار" width="1280" height="720" loading="eager" fetchpriority="high" class="hero-img">
+          </picture>
+        </div>
+      </div>
+      <div class="stats reveal">
+        <div class="stat"><b>+۵</b><span>سال تدریس و تولید محتوای آموزشی</span></div>
+        <div class="stat"><b>+۵٬۰۰۰</b><span>دنبال‌کننده اینستاگرام</span></div>
+        <div class="stat"><b>+۳۸۰</b><span>پست آموزشی رایگان</span></div>
+        <div class="stat"><b>+۲۷٬۰۰۰</b><span>بازدید ویدیوهای آموزشی آپارات</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- چرا کلاس‌های نگین -->
+  <section class="block">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">چرا کلاس‌های نگین؟</span>
+        <h2>یادگیری که از روز اول «کاربردی» است</h2>
+        <p>هدف من این نیست که فقط گرامر بخوانید؛ می‌خواهم از همان جلسات اول، زبان را در زندگی واقعی استفاده کنید.</p>
+      </div>
+      <div class="grid-4">
+        <div class="card reveal">
+          <div class="icon">🧸</div>
+          <h3>متد لانگمن برای کودکان</h3>
+          <p>آموزش الفبا تا مکالمه با کتاب قرمز (سطح پایه) و کتاب آبی (سطح پیشرفته) — ۲۶ حرف و بیش از ۱۰۰ کلمه پایه با تلفظ صحیح.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">🗣️</div>
+          <h3>تلفظ امریکن از روز اول</h3>
+          <p>هر کلمه و هر جمله با تلفظ درست و کاربرد روزمره تمرین می‌شود؛ همان سبکی که در ویدیوهای آموزشی می‌بینید.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">🎬</div>
+          <h3>دوره مجازی در منزل</h3>
+          <p>فیلم‌های آموزشی کامل هر دوره همراه با کاربرگ‌های قابل دانلود — یادگیری با ریتم خودِ زبان‌آموز.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon">💻</div>
+          <h3>آنلاین یا حضوری، انتخاب با شما</h3>
+          <p>کلاس‌های خصوصی و نیمه‌خصوصی از مبتدی تا پیشرفته، برای کودکان، نوجوانان و بزرگسالان.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- دوره‌ها -->
+  <section class="block" style="background:linear-gradient(180deg,transparent,var(--faint),transparent)">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">دوره‌های من</span>
+        <h2>برای هر سن و هر سطح، یک مسیر روشن</h2>
+        <p>نمی‌دانید از کجا شروع کنید؟ اول <a href="test.html" style="color:var(--primary);font-weight:700">تست تعیین سطح رایگان</a> بدهید.</p>
+      </div>
+      <div class="grid-4">
+        <div class="card reveal">
+          <picture>
+            <source srcset="img/course-kids.webp" type="image/webp">
+            <img src="img/course-kids.webp" alt="زبان انگلیسی کودکان با متد لانگمن" width="800" height="450" loading="lazy" class="card-img">
+          </picture>
+          <h3>زبان انگلیسی کودکان</h3>
+          <p>با متد لانگمن؛ کتاب قرمز (پایه) و آبی (پیشرفته) — از الفبا تا مکالمه.</p>
+          <a class="more" href="courses.html">رزرو این دوره ←</a>
+        </div>
+        <div class="card reveal">
+          <picture>
+            <source srcset="img/course-general-english.webp" type="image/webp">
+            <img src="img/course-general-english.webp" alt="زبان انگلیسی عمومی برای نوجوانان و بزرگسالان" width="800" height="450" loading="lazy" class="card-img">
+          </picture>
+          <h3>زبان انگلیسی عمومی</h3>
+          <p>مکالمه، گرامر، واژگان و اصطلاحات — نوجوانان و بزرگسالان.</p>
+          <a class="more" href="courses.html">رزرو این دوره ←</a>
+        </div>
+        <div class="card reveal">
+          <picture>
+            <source srcset="img/course-turkish.webp" type="image/webp">
+            <img src="img/course-turkish.webp" alt="آموزش ترکی استانبولی" width="800" height="450" loading="lazy" class="card-img">
+          </picture>
+          <h3>ترکی استانبولی</h3>
+          <p>از مبتدی تا پیشرفته؛ مناسب سفر، مهاجرت و کار.</p>
+          <a class="more" href="courses.html">رزرو این دوره ←</a>
+        </div>
+        <div class="card reveal">
+          <picture>
+            <source srcset="img/course-virtual-home.webp" type="image/webp">
+            <img src="img/course-virtual-home.webp" alt="دوره مجازی زبان در منزل" width="800" height="450" loading="lazy" class="card-img">
+          </picture>
+          <h3>دوره مجازی در منزل</h3>
+          <p>فیلم‌های آموزشی + کاربرگ‌های دانلودی؛ نمونه‌ها را در آپارات ببینید.</p>
+          <a class="more" href="courses.html">رزرو این دوره ←</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- نمونه تدریس و نتایج زبان‌آموزان -->
+  <section class="block" style="background:linear-gradient(180deg,transparent,var(--faint),transparent)">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">🎬 نمونه تدریس و نتایج</span>
+        <h2>پیش از ثبت‌نام، کار را از نزدیک ببینید</h2>
+        <p>نمونه تدریس و بازخورد واقعی زبان‌آموزان دوره کودکان لانگمن را تماشا کنید.</p>
+      </div>
+      <div class="grid-3">
+        <a class="video-card reveal" href="https://www.aparat.com/playlist/1195594/" target="_blank" rel="noopener">
+          <div class="thumb">
+            <img src="img/course-kids.webp" alt="نمونه تدریس دوره کودکان لانگمن" width="800" height="450" loading="lazy">
+            <span class="play">▶</span>
+          </div>
+          <b>نمونه تدریس دوره کودکان لانگمن</b>
+          <span>کانال آپارات · ۳ ویدیو</span>
+        </a>
+        <a class="video-card reveal" href="https://www.instagram.com/tadrise_zabane_english" target="_blank" rel="noopener">
+          <div class="thumb">
+            <img src="img/about-us.webp" alt="بازخورد زبان‌آموز آریا مهر" width="1024" height="576" loading="lazy">
+            <span class="play">▶</span>
+          </div>
+          <b>بازخورد زبان‌آموز: آریا مهر</b>
+          <span>دوره کودکان لانگمن · اینستاگرام</span>
+        </a>
+        <a class="video-card reveal" href="https://www.instagram.com/tadrise_zabane_english" target="_blank" rel="noopener">
+          <div class="thumb">
+            <img src="img/course-general-english.webp" alt="بازخورد زبان‌آموز ایلیا" width="800" height="450" loading="lazy">
+            <span class="play">▶</span>
+          </div>
+          <b>بازخورد زبان‌آموز: ایلیا</b>
+          <span>دوره کودکان لانگمن · اینستاگرام</span>
+        </a>
+      </div>
+      <div class="result-strip reveal">
+        <div class="r-item"><b>۲۶ حرف + ۱۰۴ کلمه</b><span>در دوره الفبای کودکان</span></div>
+        <div class="r-item"><b>از کتاب قرمز تا آبی</b><span>مسیر لانگمن؛ از پایه تا مکالمه</span></div>
+        <div class="r-item"><b>+۲۷٬۰۰۰ بازدید</b><span>نمونه تدریس‌ها در آپارات</span></div>
+        <a href="https://www.aparat.com/negin_asoobar" target="_blank" rel="noopener" class="r-link">همه ویدیوها در آپارات ←</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- سوالات متداول -->
+  <section class="block" style="padding-top:20px">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">سوالات متداول</span>
+        <h2>شاید سوال شما هم اینجا باشد</h2>
+      </div>
+      <div class="faq reveal">
+        <div class="faq-item">
+          <div class="faq-q">کلاس‌ها آنلاین هستند یا حضوری؟<span class="chev">▼</span></div>
+          <div class="faq-a">هر دو! بسته به شهر و شرایط شما می‌توانید در کلاس‌های آنلاین یا حضوری شرکت کنید. در جلسه مشاوره، بهترین گزینه را با هم انتخاب می‌کنیم.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">کلاس‌ها خصوصی است یا گروهی؟<span class="chev">▼</span></div>
+          <div class="faq-a">تمرکز اصلی من بر کلاس خصوصی و نیمه‌خصوصی است تا هر زبان‌آموز دقیقاً با ریتم و سطح خودش جلو برود و بیشترین بهره را ببرد.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">فرزندم از چه سنی می‌تواند شروع کند؟<span class="chev">▼</span></div>
+          <div class="faq-a">دوره کودکان با متد لانگمن برای سنین کودکی طراحی شده است — بهترین سن شروع را در جلسه مشاوره با هم بررسی می‌کنیم. دوران طلایی یادگیری زبان را از دست ندهید!</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">ترکی استانبولی هم تدریس می‌کنید؟<span class="chev">▼</span></div>
+          <div class="faq-a">بله! از مبتدی تا پیشرفته، با تمرکز بر مکالمه و کاربردهای واقعی زبان ترکی استانبولی برای سفر، مهاجرت و کار.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">دوره مجازی چطور کار می‌کند؟<span class="chev">▼</span></div>
+          <div class="faq-a">فیلم‌های آموزشی کامل هر درس را دریافت می‌کنید و با کاربرگ‌های دانلودی تمرین می‌کنید. نمونه فیلم‌ها را در کانال آپارات من ببینید.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">چطور شروع کنم؟<span class="chev">▼</span></div>
+          <div class="faq-a">سه قدم ساده: ۱) <a href="test.html" style="color:var(--primary);font-weight:700">تست تعیین سطح رایگان</a> بدهید ۲) در جلسه مشاوره رایگان شرکت کنید ۳) دوره مناسب شما شروع می‌شود!</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- دعوت به اقدام -->
+  <section class="block" style="padding-top:10px">
+    <div class="container">
+      <div class="cta-band reveal">
+        <div>
+          <h2>امروز اولین قدم را بردارید 🌱</h2>
+          <p>رزرو جلسه مشاوره رایگان — سطح و هدف شما را بررسی می‌کنیم و نقشه راه یادگیری‌تان را می‌چینیم.</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a href="contact.html" class="btn btn-white">رزرو مشاوره رایگان</a>
+          <a href="test.html" class="btn btn-ghost">تست تعیین سطح</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><img src="img/logo-96.png" alt="لوگو نگین آسوبار" width="34" height="34">نگین آسوبار</div>
+        <p>مدرس زبان انگلیسی و ترکی استانبولی — کلاس‌های آنلاین و حضوری از مبتدی تا پیشرفته، دوره تخصصی کودکان با متد لانگمن و دوره مجازی با فیلم‌های آموزشی.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/tadrise_zabane_english" target="_blank" rel="noopener" title="اینستاگرام">📷</a>
+          <a href="https://www.aparat.com/negin_asoobar" target="_blank" rel="noopener" title="آپارات">▶️</a>
+        </div>
+      </div>
+      <div>
+        <h4>دسترسی سریع</h4>
+        <ul>
+          <li><a href="courses.html">دوره‌ها و کلاس‌ها</a></li>
+          <li><a href="pricing.html">تعرفه‌ها</a></li>
+          <li><a href="test.html">تست تعیین سطح رایگان</a></li>
+          <li><a href="about.html">درباره من</a></li>
+          <li><a href="contact.html">تماس و رزرو کلاس</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>شروع سریع</h4>
+        <ul>
+          <li><a href="test.html">تست تعیین سطح رایگان</a></li>
+          <li><a href="contact.html">رزرو جلسه مشاوره</a></li>
+          <li><a href="https://www.aparat.com/negin_asoobar" target="_blank" rel="noopener">نمونه تدریس در آپارات</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© ۱۴۰۵ نگین آسوبار — تمامی حقوق محفوظ است.</div>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a href="contact.html" class="btn btn-primary" style="width:100%;padding:13px 24px">📅 رزرو کلاس و مشاوره رایگان</a>
+</div>
+
+<script>
+const menuBtn=document.getElementById('menuBtn'),navUl=document.getElementById('navUl');
+if(menuBtn){menuBtn.addEventListener('click',()=>navUl.classList.toggle('open'));}
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>q.parentElement.classList.toggle('open')));
+</script>
+</body>
+</html>
