@@ -9,6 +9,12 @@
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
 <link rel="stylesheet" href="styles.css">
+<style>
+#videoCover{transition:.25s}
+#videoCover:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(13,148,136,.32)}
+#videoCover .vc-play{transition:.2s}
+#videoCover:hover .vc-play{transform:scale(1.09);background:rgba(255,255,255,.3)}
+</style>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
@@ -192,8 +198,16 @@
         <p>نمونه تدریس و بازخورد واقعی زبان‌آموزان دوره کودکان لانگمن را تماشا کنید.</p>
       </div>
       <div class="reveal" style="max-width:720px;margin:0 auto 28px">
-        <iframe src="https://www.aparat.com/video/video/embed/videohash/9pLac/vt/frame" style="width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:16px;display:block;background:var(--card)" allowfullscreen loading="lazy" title="نمونه تدریس دوره کودکان لانگمن"></iframe>
-        <div style="text-align:center;font-size:13px;color:var(--muted);margin-top:8px">نمونه تدریس دوره کودکان لانگمن — پخش مستقیم از آپارات</div>
+        <div id="videoCover" role="button" tabindex="0" aria-label="پخش ویدیوی نمونه تدریس" style="position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;cursor:pointer;border:1px solid var(--line);background:linear-gradient(135deg,#0f766e,#0d9488 55%,#14b8a6);display:grid;place-items:center;box-shadow:var(--sh)">
+          <div style="text-align:center;padding:20px;color:#fff">
+            <div class="vc-play" style="width:86px;height:86px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center;margin:0 auto 16px">
+              <svg class="icn" style="width:40px;height:40px"><use href="#i-play"/></svg>
+            </div>
+            <b style="font-size:18.5px">نمونه تدریس دوره کودکان لانگمن</b>
+            <div style="font-size:13px;opacity:.85;margin-top:6px">۰:۳۱ · پخش مستقیم از آپارات</div>
+          </div>
+        </div>
+        <div id="videoFrame" style="display:none"></div>
       </div>
       <div class="grid-3">
         <a class="video-card reveal" href="https://www.aparat.com/playlist/1195594/" target="_blank" rel="noopener">
@@ -353,6 +367,19 @@ if(menuBtn){menuBtn.addEventListener('click',()=>navUl.classList.toggle('open'))
 const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>q.parentElement.classList.toggle('open')));
+
+/* پخش ویدیوی نمونه تدریس: با کلیک روی کاور، پخش‌کننده آپارات لود می‌شود */
+const vc=document.getElementById('videoCover');
+if(vc){
+ const loadVideo=()=>{
+  const w=document.getElementById('videoFrame');
+  w.style.display='block';
+  w.innerHTML='<iframe src="https://www.aparat.com/video/video/embed/videohash/9pLac/vt/frame?autoplay=1" style="width:100%;aspect-ratio:16/9;border:1px solid var(--line);border-radius:16px;display:block;background:var(--card)" allow="autoplay; fullscreen" allowfullscreen title="نمونه تدریس دوره کودکان لانگمن"></iframe>';
+  vc.style.display='none';
+ };
+ vc.addEventListener('click',loadVideo,{once:true});
+ vc.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();loadVideo();}},{once:true});
+}
 </script>
 </body>
 </html>
