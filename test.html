@@ -55,6 +55,7 @@
         <li><a href="pricing.html">تعرفه‌ها</a></li>
         <li><a href="test.html" class="active">تست تعیین سطح</a></li>
         <li><a href="about.html">درباره من</a></li>
+        <li><a href="blog.html">مقالات</a></li>
         <li><a href="contact.html">تماس و رزرو</a></li>
       </ul>
     </nav>
@@ -93,8 +94,9 @@
             <a href="contact.html" class="btn btn-accent">رزرو جلسه مشاوره رایگان</a>
             <a href="courses.html" class="btn btn-outline">مشاهده دوره‌ها</a>
           </div>
-          <div style="margin-top:16px">
+          <div style="margin-top:16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
             <button class="btn btn-ghost" id="retryBtn" style="border-color:var(--primary);color:var(--primary);padding:8px 20px;font-size:13.5px"><svg class="icn s"><use href="#i-refresh"/></svg> تست مجدد</button>
+            <button class="btn btn-ghost" id="shareBtn" style="border-color:var(--primary);color:var(--primary);padding:8px 20px;font-size:13.5px"><svg class="icn s"><use href="#i-send"/></svg> اشتراک‌گذاری نتیجه</button>
           </div>
         </div>
       </div>
@@ -136,6 +138,7 @@
           <li><a href="pricing.html">تعرفه‌ها</a></li>
           <li><a href="test.html">تست تعیین سطح رایگان</a></li>
           <li><a href="about.html">درباره من</a></li>
+          <li><a href="blog.html">مقالات آموزشی</a></li>
           <li><a href="contact.html">تماس و رزرو کلاس</a></li>
         </ul>
       </div>
@@ -176,7 +179,7 @@ const QUESTIONS=[
 ];
 
 const fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
-let idx=0,score=0,locked=false;
+let idx=0,score=0,locked=false,lastBadge='';
 const bar=document.getElementById('bar'),qCount=document.getElementById('qCount'),qTitle=document.getElementById('qTitle'),opts=document.getElementById('opts');
 
 function render(){
@@ -236,6 +239,7 @@ function finish(){
  document.getElementById('levelBadge').textContent=badge;
  document.getElementById('levelTitle').innerHTML=title;
  document.getElementById('levelDesc').innerHTML=desc;
+ lastBadge=badge;
 }
 
 document.getElementById('retryBtn').addEventListener('click',()=>{
@@ -243,6 +247,16 @@ document.getElementById('retryBtn').addEventListener('click',()=>{
  document.getElementById('resultArea').style.display='none';
  document.getElementById('quizArea').style.display='block';
  render();
+});
+
+document.getElementById('shareBtn').addEventListener('click',async function(){
+ const txt='نتیجه تست تعیین سطح من در سایت نگین آسوبار: '+lastBadge+' ✨ nela.indevs.in';
+ const btn=this;
+ try{
+  if(navigator.share){await navigator.share({text:txt});return;}
+  if(navigator.clipboard){await navigator.clipboard.writeText(txt);}
+  const o=btn.textContent;btn.textContent='✓ کپی شد!';setTimeout(()=>btn.textContent=o,1600);
+ }catch(e){}
 });
 
 render();
