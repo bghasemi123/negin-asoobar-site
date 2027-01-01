@@ -40,6 +40,7 @@
 <symbol id="i-thumbs" viewBox="0 0 24 24"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></symbol>
 <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></symbol>
 <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="8 12 11 15 16 9"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
 </svg>
 
 <header>
@@ -125,8 +126,10 @@
 
           <div class="compose" id="compose">
             <h3><svg class="icn s"><use href="#i-check"/></svg> درخواست شما آماده شد! از یکی از راه‌های زیر ارسال کنید:</h3>
+            <div style="font-size:13px;color:var(--muted);margin:-4px 0 10px">در بله، پیام را برای این شماره بفرستید: <bdo dir="ltr" style="color:var(--primary);font-weight:800;white-space:nowrap">0939 912 7414</bdo></div>
             <textarea id="msgText" readonly></textarea>
             <div class="compose-actions">
+              <a class="btn" id="baleBtn" href="#" target="_blank" rel="noopener" style="background:linear-gradient(135deg,#00c9a7,#009d7d);color:#fff;box-shadow:0 8px 20px rgba(0,184,148,.35)"><svg class="icn s"><use href="#i-message"/></svg> ارسال در بله</a>
               <a class="btn btn-wa" id="waBtn" href="#" target="_blank" rel="noopener" style="display:none"><svg class="icn s"><use href="#i-message"/></svg> ارسال در واتساپ</a>
               <a class="btn btn-tg" id="tgBtn" href="#" target="_blank" rel="noopener" style="display:none"><svg class="icn s"><use href="#i-send"/></svg> ارسال در تلگرام</a>
               <button type="button" class="btn btn-outline" id="copyBtn"><svg class="icn s"><use href="#i-clipboard"/></svg> کپی متن پیام</button>
@@ -146,7 +149,6 @@
             </div>
           </div>
 
-          <!-- ✏️ شماره تماس و آیدی‌های تلگرام/واتساپ خود را اینجا اضافه کنید -->
           <div class="info-card">
             <div class="ic"><svg class="icn "><use href="#i-instagram"/></svg></div>
             <div>
@@ -166,10 +168,20 @@
           </div>
 
           <div class="info-card">
-            <div class="ic"><svg class="icn "><use href="#i-message"/></svg></div>
+            <div class="ic"><svg class="icn "><use href="#i-phone"/></svg></div>
             <div>
-              <b>تلگرام و واتساپ</b>
-              <span>در حال راه‌اندازی — فعلاً از دایرکت اینستاگرام در ارتباط باشید</span>
+              <b>تماس، بله و واتساپ</b>
+              <span>تماس بگیرید یا در بله و واتساپ پیام بدهید</span>
+              <a class="handle" href="tel:+989399127414">0939 912 7414 ←</a>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="ic"><svg class="icn "><use href="#i-send"/></svg></div>
+            <div>
+              <b>تلگرام</b>
+              <span>پیام مستقیم به همین شماره</span>
+              <a class="handle" href="https://t.me/+989399127414" target="_blank" rel="noopener">t.me/+989399127414 ←</a>
             </div>
           </div>
 
@@ -236,10 +248,8 @@
 const menuBtn=document.getElementById('menuBtn'),navUl=document.getElementById('navUl');
 if(menuBtn){menuBtn.addEventListener('click',()=>navUl.classList.toggle('open'));}
 
-/* ✏️ برای فعال شدن دکمه‌های واتساپ و تلگرام، شماره و آیدی خود را اینجا وارد کنید:
-   مثال: const WHATSAPP='989121234567';  const TELEGRAM='negin_teacher';  */
-const WHATSAPP='';   // شماره واتساپ با کد کشور، بدون +
-const TELEGRAM='';   // آیدی تلگرام بدون @
+const WHATSAPP='989399127414';    // شماره واتساپ با کد کشور، بدون +
+const TELEGRAM='+989399127414';   // شماره تلگرام با +
 
 const INSTA='https://www.instagram.com/tadrise_zabane_english';
 
@@ -254,6 +264,7 @@ document.getElementById('bookForm').addEventListener('submit',function(e){
  const waBtn=document.getElementById('waBtn'),tgBtn=document.getElementById('tgBtn');
  if(WHATSAPP){waBtn.style.display='inline-flex';waBtn.href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg);}
  if(TELEGRAM){tgBtn.style.display='inline-flex';tgBtn.href='https://t.me/'+TELEGRAM;}
+ document.getElementById('baleBtn').href='https://ble.ir/share?text='+encodeURIComponent(msg);
  box.scrollIntoView({behavior:'smooth'});
 });
 
