@@ -12,8 +12,8 @@
 <style>
 #videoCover{transition:.25s}
 #videoCover:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(13,148,136,.32)}
-#videoCover .vc-play{transition:.2s}
-#videoCover:hover .vc-play{transform:scale(1.09);background:rgba(255,255,255,.3)}
+.vc-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);transition:.2s}
+#videoCover:hover .vc-play{transform:translate(-50%,-50%) scale(1.09);background:rgba(7,54,50,.72)}
 </style>
 </head>
 <body>
@@ -198,14 +198,12 @@
         <p>نمونه تدریس و بازخورد واقعی زبان‌آموزان دوره کودکان لانگمن را تماشا کنید.</p>
       </div>
       <div class="reveal" style="max-width:720px;margin:0 auto 28px">
-        <div id="videoCover" role="button" tabindex="0" aria-label="پخش ویدیوی نمونه تدریس" style="position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;cursor:pointer;border:1px solid var(--line);background:linear-gradient(135deg,#0f766e,#0d9488 55%,#14b8a6);display:grid;place-items:center;box-shadow:var(--sh)">
-          <div style="text-align:center;padding:20px;color:#fff">
-            <div class="vc-play" style="width:86px;height:86px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center;margin:0 auto 16px">
-              <svg class="icn" style="width:40px;height:40px"><use href="#i-play"/></svg>
-            </div>
-            <b style="font-size:18.5px">نمونه تدریس دوره کودکان لانگمن</b>
-            <div style="font-size:13px;opacity:.85;margin-top:6px">۰:۳۱ · پخش مستقیم از آپارات</div>
+        <div id="videoCover" role="button" tabindex="0" aria-label="پخش ویدیوی نمونه تدریس — دوره کودکان لانگمن" style="position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;cursor:pointer;border:1px solid var(--line);background:url('img/cover1.webp') center/cover no-repeat,url('img/Cover1.jpg') center/cover no-repeat,linear-gradient(135deg,#0f766e,#0d9488 55%,#14b8a6);box-shadow:var(--sh)">
+          <span style="position:absolute;top:12px;left:12px;background:rgba(7,54,50,.62);color:#fff;font-size:12.5px;font-weight:700;padding:4px 12px;border-radius:999px">نمونه تدریس</span>
+          <div class="vc-play" style="width:86px;height:86px;border-radius:50%;background:rgba(7,54,50,.55);color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px rgba(2,44,41,.38)">
+            <svg class="icn" style="width:40px;height:40px;fill:#fff;stroke:none"><use href="#i-play"/></svg>
           </div>
+          <span style="position:absolute;bottom:12px;right:12px;background:rgba(7,54,50,.62);color:#fff;font-size:12.5px;padding:4px 12px;border-radius:999px">۰:۳۱ · آپارات</span>
         </div>
         <div id="videoFrame" style="display:none"></div>
       </div>
